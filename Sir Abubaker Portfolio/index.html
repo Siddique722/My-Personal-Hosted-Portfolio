@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siddiqui Qureshi | Flutter Architect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="loading-active">
+
+    <!-- Pre-Loader Screen Overlay -->
+    <div id="loader-screen">
+        <div class="loader-bg-panel left"></div>
+        <div class="loader-bg-panel right"></div>
+        <div class="loader-content">
+            <div class="loader-logo-wrap">
+                <span class="loader-logo-text">Siddiqui<span>.dev</span></span>
+                <div class="loader-tagline">Senior Flutter Architect</div>
+            </div>
+            <div class="loader-bar-container">
+                <div class="loader-bar-glow" id="loader-bar-glow"></div>
+                <div class="loader-bar-fill" id="loader-bar-fill"></div>
+            </div>
+            <div class="loader-status" id="loader-status">Initializing core modules...</div>
+            <div class="loader-percentage" id="loader-percent">0%</div>
+        </div>
+    </div>
+
+    <!-- Ambient Micro-Grid Canvas Layers -->
+    <canvas id="ambient-canvas"></canvas>
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-brand">
+            Siddiqui<span>.dev</span>
+        </a>
+        
+        <ul class="nav-menu" id="nav-menu">
+            <li class="nav-item active"><a href="#home">Home</a></li>
+            <li class="nav-item"><a href="#about">About</a></li>
+            <li class="nav-item"><a href="#skills">Skills</a></li>
+            <li class="nav-item"><a href="#portfolio">Work</a></li>
+            <li class="nav-item"><a href="#experience">Experience</a></li>
+            <li class="nav-item"><a href="#reviews">Reviews</a></li>
+            <li class="nav-item"><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-cta">
+            Contact
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Main Wrapper -->
+    <div class="portfolio-wrapper">
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-left">
+                <div class="hero-greeting">
+                    Senior Flutter Engineer
+                </div>
+                <h1 class="hero-name">
+                    Developing <strong>fluid interfaces</strong> and modular code.
+                </h1>
+                <div class="hero-title-container">
+                    <span id="typewriter-text">Senior Flutter Architect</span>
+                    <span class="typewriter-caret"></span>
+                </div>
+                <p class="hero-desc">
+                    Designing and engineering high-fidelity mobile applications. Translating complex wireframes and product designs into scalable and performant code using Dart & Flutter.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        View Projects
+                    </a>
+                    <button class="btn btn-secondary btn-download-progress" id="resume-download-btn">
+                        <span class="spinner"></span>
+                        <span class="btn-text">Download Resume</span>
+                        <i class="fa-solid fa-arrow-down icon-default"></i>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <span class="stat-num">5+</span>
+                        <span class="stat-desc">Years Exp</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">20+</span>
+                        <span class="stat-desc">Apps Built</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">1M+</span>
+                        <span class="stat-desc">App Installs</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-right">
+                <div class="device-simulator-container" id="device-simulator-container">
+                    <div class="phone-mockup" id="phone-mockup">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <!-- App View (Shown on Desktop) -->
+                            <div class="phone-app-screen">
+                                <div class="phone-status-bar">
+                                    <span class="phone-time">09:41</span>
+                                    <div class="phone-status-right">
+                                        <i class="fa-solid fa-signal"></i>
+                                        <i class="fa-solid fa-wifi"></i>
+                                        <i class="fa-solid fa-battery-full"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="phone-viewport">
+                                    <!-- Screen 1: Profile View -->
+                                    <div class="phone-screen-panel" id="panel-profile">
+                                        <img src="images/1740983511570.png" class="phone-profile-img" alt="Siddiqui Qureshi Grayscale Portrait">
+                                        <div class="phone-app-details">
+                                            <span class="phone-title">Siddiqui Qureshi</span>
+                                            <span class="phone-subtitle">Senior Flutter Architect</span>
+                                            <div class="phone-ui-bar"></div>
+                                            <div class="phone-ui-bar short"></div>
+                                        </div>
+                                        <button class="phone-btn" id="phone-framework-btn">Flutter Framework</button>
+                                    </div>
+                                    
+                                    <!-- Screen 2: Mini Portfolio App View -->
+                                    <div class="phone-screen-panel" id="panel-demo">
+                                        <!-- App Header -->
+                                        <div class="app-header">
+                                            <button class="app-back-btn" id="phone-back-btn" title="Back to profile card">
+                                                <i class="fa-solid fa-chevron-left"></i>
+                                            </button>
+                                            <span class="app-header-title">Siddiqui.dev</span>
+                                            <div style="width: 20px;"></div> <!-- Spacer for centering title -->
+                                        </div>
+                                        
+                                        <!-- App Body Viewport -->
+                                        <div class="app-body">
+                                            <!-- Tab 1: Bio View -->
+                                            <div class="app-tab-content active" id="app-tab-bio">
+                                                <div class="app-section-title">Hello! 👋</div>
+                                                <p class="app-text">
+                                                    I'm Siddiqui Qureshi, a Senior Flutter Architect from Dera Ismail Khan.
+                                                    <br><br>
+                                                    I build fast, beautiful, and modular mobile experiences with optimized render flows.
+                                                </p>
+                                                <div class="app-badge-box">
+                                                    <div class="app-badge"><i class="fa-solid fa-bolt"></i> Fast UI</div>
+                                                    <div class="app-badge"><i class="fa-solid fa-shield-halved"></i> Clean Code</div>
+                                                </div>
+                                            </div>
+                                            
+                                            <!-- Tab 2: Skills View -->
+                                            <div class="app-tab-content" id="app-tab-skills">
+                                                <div class="app-section-title">Capabilities</div>
+                                                <div class="app-skills-list">
+                                                    <div class="app-skill-item">
+                                                        <span>Flutter & Dart</span>
+                                                        <span class="skill-level">Expert</span>
+                                                    </div>
+                                                    <div class="app-skill-item">
+                                                        <span>State (BLoC, Riverpod)</span>
+                                                        <span class="skill-level">Expert</span>
+                                                    </div>
+                                                    <div class="app-skill-item">
+                                                        <span>Clean Architecture</span>
+                                                        <span class="skill-level">Advanced</span>
+                                                    </div>
+                                                    <div class="app-skill-item">
+                                                        <span>Native Method Channels</span>
+                                                        <span class="skill-level">Intermediate</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <!-- Tab 3: Work View -->
+                                            <div class="app-tab-content" id="app-tab-work">
+                                                <div class="app-section-title">Projects</div>
+                                                <div class="app-projects-list">
+                                                    <div class="app-project-card">
+                                                        <div class="app-project-name">E-Commerce App</div>
+                                                        <div class="app-project-desc">Riverpod state, Clean Architecture framework.</div>
+                                                    </div>
+                                                    <div class="app-project-card">
+                                                        <div class="app-project-name">Delivery Solution</div>
+                                                        <div class="app-project-desc">BLoC pattern, live routing integrations.</div>
+                                                    </div>
+                                                    <div class="app-project-card">
+                                                        <div class="app-project-name">Financial Tool</div>
+                                                        <div class="app-project-desc">Local secure SQLite offline databases.</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <!-- Tab 4: Contact View -->
+                                            <div class="app-tab-content" id="app-tab-contact">
+                                                <div class="app-section-title">Contact</div>
+                                                <div class="app-contact-details">
+                                                    <div class="app-contact-row">
+                                                        <i class="fa-solid fa-location-dot"></i>
+                                                        <span>Dera Ismail Khan, PK</span>
+                                                    </div>
+                                                    <div class="app-contact-row">
+                                                        <i class="fa-solid fa-envelope"></i>
+                                                        <span>siddiqui@gmail.dev</span>
+                                                    </div>
+                                                    <div class="app-contact-row">
+                                                        <i class="fa-solid fa-briefcase"></i>
+                                                        <span>Open to Remote Contracts</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- App Bottom Navigation Bar -->
+                                        <div class="app-nav-bar">
+                                            <button class="app-nav-btn active" data-app-tab="bio">
+                                                <i class="fa-solid fa-user"></i>
+                                                <span>Bio</span>
+                                            </button>
+                                            <button class="app-nav-btn" data-app-tab="skills">
+                                                <i class="fa-solid fa-graduation-cap"></i>
+                                                <span>Skills</span>
+                                            </button>
+                                            <button class="app-nav-btn" data-app-tab="work">
+                                                <i class="fa-solid fa-briefcase"></i>
+                                                <span>Work</span>
+                                            </button>
+                                            <button class="app-nav-btn" data-app-tab="contact">
+                                                <i class="fa-solid fa-paper-plane"></i>
+                                                <span>Contact</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Code View (Shown on Mobile) -->
+                            <div class="phone-code-screen">
+                                <div class="code-line"><span class="code-keyword">import</span> <span class="code-string">'flutter.dart'</span>;</div>
+                                <div class="code-line"><span class="code-keyword">class</span> <span class="code-class">Dev</span> <span class="code-keyword">extends</span> <span class="code-class">Stateless</span> {</div>
+                                <div class="code-line">&nbsp;&nbsp;<span class="code-class">Widget</span> build() {</div>
+                                <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-class">FlutterDeveloper</span>(</div>
+                                <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name: <span class="code-string">'Siddiqui Qureshi'</span>,</div>
+                                <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;location: <span class="code-string">'DI Khan, PK'</span>,</div>
+                                <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;experience: <span class="code-string">'5+ Years'</span>,</div>
+                                <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;architect: <span class="code-keyword">true</span>,</div>
+                                <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;);</div>
+                                <div class="code-line">&nbsp;&nbsp;}</div>
+                                <div class="code-line">}</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Floating Widget Nodes -->
+                    <div class="widget-node node-1" data-depth="0.3">WidgetTree</div>
+                    <div class="widget-node node-2" data-depth="0.6">AnimatedBuilder()</div>
+                    <div class="widget-node node-3" data-depth="0.4">CustomPaint()</div>
+                    <div class="widget-node node-4" data-depth="0.7">GestureDetector</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Infinite Ticker Banner -->
+        <div class="ticker-banner">
+            <div class="ticker-track">
+                <div class="ticker-item">
+                    <span>Flutter Developer</span>
+                    <span class="ticker-dot">•</span>
+                    <span>iOS & Android Apps</span>
+                    <span class="ticker-dot">•</span>
+                    <span>Clean Architecture</span>
+                    <span class="ticker-dot">•</span>
+                    <span>State Management</span>
+                    <span class="ticker-dot">•</span>
+                    <span>60 FPS Animations</span>
+                    <span class="ticker-dot">•</span>
+                    <span>Custom Widget Specialist</span>
+                    <span class="ticker-dot">•</span>
+                </div>
+                <div class="ticker-item">
+                    <span>Flutter Developer</span>
+                    <span class="ticker-dot">•</span>
+                    <span>iOS & Android Apps</span>
+                    <span class="ticker-dot">•</span>
+                    <span>Clean Architecture</span>
+                    <span class="ticker-dot">•</span>
+                    <span>State Management</span>
+                    <span class="ticker-dot">•</span>
+                    <span>60 FPS Animations</span>
+                    <span class="ticker-dot">•</span>
+                    <span>Custom Widget Specialist</span>
+                    <span class="ticker-dot">•</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="about-container">
+                <!-- Left: Editorial Narrative -->
+                <div class="about-narrative">
+                    <span class="about-tag">My Profile</span>
+                    <h3 class="about-heading">Crafting performant mobile experiences with clean, <strong>modular architecture</strong>.</h3>
+                    <p class="about-desc">
+                        I am a Senior Flutter Developer based in Dera Ismail Khan, Pakistan, specializing in building high-fidelity, production-grade applications for iOS, Android, and the Web.
+                        <br><br>
+                        My work revolves around converting complex system designs into reactive Flutter codebases. I emphasize clean code, predictable state management, and smooth 60fps animations.
+                    </p>
+                    
+                    <div class="about-quick-info">
+                        <div class="quick-info-item">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Dera Ismail Khan, PK</span>
+                        </div>
+                        <div class="quick-info-item">
+                            <span class="info-label">Availability</span>
+                            <span class="info-value">Open to Remote / Relocation</span>
+                        </div>
+                        <div class="quick-info-item">
+                            <span class="info-label">Current Role</span>
+                            <span class="info-value">Senior Mobile Architect</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Architecture Panel -->
+                <div class="about-interactive-panel">
+                    <div class="panel-tabs">
+                        <button class="panel-tab-btn active" data-target="philosophy">Philosophy</button>
+                        <button class="panel-tab-btn" data-target="toolkit">Toolkit</button>
+                        <button class="panel-tab-btn" data-target="metrics">Performance</button>
+                    </div>
+                    
+                    <div class="panel-content-wrapper">
+                        <!-- Philosophy Tab -->
+                        <div class="panel-content active" id="tab-philosophy">
+                            <h5 class="panel-title">Development Principles</h5>
+                            <ul class="principles-list">
+                                <li>
+                                    <div class="principle-icon"><i class="fa-solid fa-code"></i></div>
+                                    <div class="principle-info">
+                                        <h6>Clean Architecture & BLoC</h6>
+                                        <p>Separation of concerns using testable layers (Data, Domain, Presentation) and reactive state flows.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="principle-icon"><i class="fa-solid fa-bolt"></i></div>
+                                    <div class="principle-info">
+                                        <h6>Optimized Render Cycles</h6>
+                                        <p>Atomic widget rebuild optimization, layout boundary controls, and avoiding costly state refreshes.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="principle-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                                    <div class="principle-info">
+                                        <h6>Modular Integration</h6>
+                                        <p>Encapsulated packages, custom painters, and seamless native platform integrations via method channels.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Toolkit Tab -->
+                        <div class="panel-content" id="tab-toolkit">
+                            <h5 class="panel-title">Stack & Integration</h5>
+                            <p class="panel-subtitle">Key frameworks, libraries, and design patterns utilized in daily production workflows:</p>
+                            <div class="tech-tag-group">
+                                <span class="tech-tag">Dart & Flutter</span>
+                                <span class="tech-tag">BLoC / Cubit</span>
+                                <span class="tech-tag">Riverpod</span>
+                                <span class="tech-tag">Clean Architecture</span>
+                                <span class="tech-tag">Hive / SQLite</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">REST APIs / GraphQL</span>
+                                <span class="tech-tag">CI/CD (Codemagic)</span>
+                                <span class="tech-tag">Git / GitHub Actions</span>
+                                <span class="tech-tag">Unit / Integration Testing</span>
+                            </div>
+                        </div>
+
+                        <!-- Metrics Tab -->
+                        <div class="panel-content" id="tab-metrics">
+                            <h5 class="panel-title">Benchmark Targets</h5>
+                            <p class="panel-subtitle">Target metrics prioritized during software builds and release optimizations:</p>
+                            <div class="metrics-container">
+                                <div class="metric-progress-item">
+                                    <div class="metric-header">
+                                        <span>UI Frame Rate (Target 60/120 FPS)</span>
+                                        <span class="metric-val">99% Stability</span>
+                                    </div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 99%;"></div>
+                                    </div>
+                                </div>
+                                <div class="metric-progress-item">
+                                    <div class="metric-header">
+                                        <span>Cold App Launch Time</span>
+                                        <span class="metric-val">&lt; 1.2 Seconds</span>
+                                    </div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 92%;"></div>
+                                    </div>
+                                </div>
+                                <div class="metric-progress-item">
+                                    <div class="metric-header">
+                                        <span>Memory Footprint Overhead</span>
+                                        <span class="metric-val">&lt; 150 MB</span>
+                                    </div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 88%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Capabilities</h2>
+                <div class="section-subtitle">Primary engineering domains, languages, and tools.</div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Card 1 -->
+                <div class="skill-category-card">
+                    <h3 class="skill-category-title">
+                        <i class="fa-solid fa-mobile"></i> Mobile Frontend
+                    </h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Flutter Framework</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Dart Language</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Micro-Animations</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="skill-category-card">
+                    <h3 class="skill-category-title">
+                        <i class="fa-solid fa-database"></i> Backend & States
+                    </h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">BLoC / Provider / GetX</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Firebase Integrations</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">REST / WebSockets</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="skill-category-card">
+                    <h3 class="skill-category-title">
+                        <i class="fa-solid fa-gear"></i> Tools & Workflows
+                    </h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Clean Architecture</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & Actions CI/CD</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">App Store Publishing</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-progress-bg">
+                                <div class="skill-progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio-section" id="portfolio">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Projects</h2>
+                <div class="section-subtitle">Click items to inspect project components, assets, and technology details.</div>
+            </div>
+
+            <!-- Filters -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+                <button class="filter-btn" data-filter="social">Social Connect</button>
+                <button class="filter-btn" data-filter="health">Health Tracker</button>
+                <button class="filter-btn" data-filter="finance">Fintech</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="ecommerce" data-id="e-commerce">
+                    <div class="project-img-wrapper">
+                        <img src="images/e commerce.png" alt="E-Commerce Storefront Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Stripe</span>
+                            <span class="project-tag">GetX</span>
+                        </div>
+                        <h4 class="project-title">E-Commerce Storefront</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">A premium cross-platform retail app. Features integrated payments, instant cart calculation, and local cache backups.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="social" data-id="social-connect">
+                    <div class="project-img-wrapper">
+                        <img src="images/social connect.png" alt="Social Connect Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">WebSockets</span>
+                            <span class="project-tag">NodeJS</span>
+                        </div>
+                        <h4 class="project-title">Social Connect Node</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Real-time chatting with fully encrypted web sockets. Supports media uploads and dynamic message status notification markers.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="health" data-id="health-tracker">
+                    <div class="project-img-wrapper">
+                        <img src="images/health tracking.png" alt="Health Tracker Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">HealthKit</span>
+                            <span class="project-tag">BLoC</span>
+                        </div>
+                        <h4 class="project-title">Vitality Health Tracker</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Interactive dashboard measuring physiological data. Synchronizes heart rate, step count, and sleep telemetry in the background.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="finance" data-id="finance-manager">
+                    <div class="project-img-wrapper">
+                        <img src="images/finance manager.png" alt="Finance Manager Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Hive DB</span>
+                            <span class="project-tag">Charts</span>
+                        </div>
+                        <h4 class="project-title">Capital Ledger Manager</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">A secure personal ledger app with interactive charts. Calculates balance sheets, transaction histories, and financial projections.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Rapidit -->
+                <div class="project-card" data-category="ecommerce" data-id="rapidit">
+                    <div class="project-img-wrapper">
+                        <img src="images/rapidit.png" alt="Rapidit Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Laravel API</span>
+                            <span class="project-tag">On-Demand</span>
+                        </div>
+                        <h4 class="project-title">Rapidit – House Help</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">On-demand service booking app connecting users with household helpers in Bengaluru in 10 minutes.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: H Pulse -->
+                <div class="project-card" data-category="health" data-id="hpulse">
+                    <div class="project-img-wrapper">
+                        <img src="images/hpulse.png" alt="H Pulse Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Telemedicine</span>
+                            <span class="project-tag">Emergency</span>
+                        </div>
+                        <h4 class="project-title">H Pulse Healthcare</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Emergency medical assistant app for medical logs, ambulance bookings, and doctor consults.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: ConsultX -->
+                <div class="project-card" data-category="health" data-id="consultx">
+                    <div class="project-img-wrapper">
+                        <img src="images/consultx.png" alt="ConsultX Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">WebRTC</span>
+                            <span class="project-tag">PayU</span>
+                        </div>
+                        <h4 class="project-title">ConsultX Platform</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">On-demand expert advisory portal featuring user and pro apps with secure WebRTC video rooms.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: Chicken Valley -->
+                <div class="project-card" data-category="ecommerce" data-id="chickenvalley">
+                    <div class="project-img-wrapper">
+                        <img src="images/chickenvalley.png" alt="Chicken Valley Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Food Ordering</span>
+                            <span class="project-tag">Stripe</span>
+                        </div>
+                        <h4 class="project-title">Chicken Valley Horsham</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Food delivery and ordering app for Chicken Valley takeaway in Horsham, UK with cart checkouts.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9: My Pro Player -->
+                <div class="project-card" data-category="social" data-id="myproplayer">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="My Pro Player Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Social</span>
+                            <span class="project-tag">Sports</span>
+                        </div>
+                        <h4 class="project-title">My Pro Player</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Sleek fan-to-athlete interactive community with video streams, chats, and profiles.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 10: Poniq Music App -->
+                <div class="project-card" data-category="social" data-id="poniq">
+                    <div class="project-img-wrapper">
+                        <img src="images/poniq.png" alt="Poniq Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Audio Streaming</span>
+                            <span class="project-tag">Riverpod</span>
+                        </div>
+                        <h4 class="project-title">Poniq Music Player</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Modern music streaming application supporting lock-screen background playback and equalizers.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 11: Unibuddi -->
+                <div class="project-card" data-category="social" data-id="unibuddi">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Unibuddi Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">GetX</span>
+                            <span class="project-tag">Student Network</span>
+                            <span class="project-tag">WebSockets</span>
+                        </div>
+                        <h4 class="project-title">Unibuddi Student Connect</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Mentorship network matching university applicants with ambassadors for real-time guides.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 12: Amaan Property -->
+                <div class="project-card" data-category="ecommerce" data-id="amaanproperty">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Amaan Property Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Real Estate</span>
+                            <span class="project-tag">Mapbox</span>
+                        </div>
+                        <h4 class="project-title">Amaan Property Finder</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Real estate browsing app showing detailed nearby properties, maps, and agent messaging.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 13: Adabzaar -->
+                <div class="project-card" data-category="social" data-id="adabzaar">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Adabzaar Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Riverpod</span>
+                            <span class="project-tag">Urdu Poetry</span>
+                            <span class="project-tag">Literature</span>
+                        </div>
+                        <h4 class="project-title">Adabzaar Literature</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Specialized literature forum for reading, sharing Urdu blogs, and nested community discussions.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 14: Ludo Safari -->
+                <div class="project-card" data-category="social" data-id="ludosafari">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Ludo Safari Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flame Engine</span>
+                            <span class="project-tag">Multiplayer</span>
+                            <span class="project-tag">WebSockets</span>
+                        </div>
+                        <h4 class="project-title">Ludo Safari Gaming</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Online multiplayer Ludo board game featuring Flame mechanics and real-time socket sessions.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 15: El-Talk -->
+                <div class="project-card" data-category="social" data-id="eltalk">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="El-Talk Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">VoIP Voice</span>
+                            <span class="project-tag">Agora RTC</span>
+                        </div>
+                        <h4 class="project-title">El-Talk Audio Rooms</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">VoIP community platform supporting public audio room logs, voice messaging, and global calls.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 16: YoWiFi -->
+                <div class="project-card" data-category="finance" data-id="yowifi">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="YoWiFi Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Stripe Connect</span>
+                            <span class="project-tag">WiFi Sharing</span>
+                            <span class="project-tag">Micro-pay</span>
+                        </div>
+                        <h4 class="project-title">YoWiFi Node Sharing</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Bandwidth monetization tool allowing routers to share internet dynamically via card gates.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 17: Next Widgher -->
+                <div class="project-card" data-category="social" data-id="nextwidgher">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Next Widgher Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Widgets</span>
+                            <span class="project-tag">Utility</span>
+                        </div>
+                        <h4 class="project-title">Next Widgher Customizer</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Utility application for setting up calendar, clock, and lockscreen widgets on Android & iOS.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 18: Swyfty -->
+                <div class="project-card" data-category="ecommerce" data-id="swyfty">
+                    <div class="project-img-wrapper">
+                        <img src="images/swyfty.png" alt="Swyfty Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Ride-Hailing</span>
+                            <span class="project-tag">Maps SDK</span>
+                        </div>
+                        <h4 class="project-title">Swyfty Taxi Ecosystem</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Complete passenger booking and driver-dispatch app with map routes and fare estimations.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 19: Center Plate -->
+                <div class="project-card" data-category="ecommerce" data-id="centerplate">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Center Plate Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Laravel API</span>
+                            <span class="project-tag">Table Booking</span>
+                            <span class="project-tag">Dining</span>
+                        </div>
+                        <h4 class="project-title">Center Plate Bookings</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Culinary food ordering and restaurant table booking portal with customizable menus.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 20: Deliv User App -->
+                <div class="project-card" data-category="ecommerce" data-id="deliv">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Deliv Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Delivery</span>
+                            <span class="project-tag">Morocco</span>
+                        </div>
+                        <h4 class="project-title">Deliv Moroccan Courier</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Moroccan courier service and meal ordering platform supporting live ETA updates and routes.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 21: AudFam App -->
+                <div class="project-card" data-category="social" data-id="audfam">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="AudFam Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">AI Audio</span>
+                            <span class="project-tag">ElevenLabs</span>
+                            <span class="project-tag">Family Hub</span>
+                        </div>
+                        <h4 class="project-title">AudFam Audio Sharing</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">AI voice generation app allowing families to record voice notes and convert ideas to music.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 22: Helpout User -->
+                <div class="project-card" data-category="health" data-id="helpout">
+                    <div class="project-img-wrapper">
+                        <img src="images/general_app.png" alt="Helpout Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">CodeMiner</span>
+                            <span class="project-tag">SOS Tap</span>
+                            <span class="project-tag">Assistance</span>
+                        </div>
+                        <h4 class="project-title">HelpOut! Emergency</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">SOS safety assistant matching users with nearest medical or home responders in one tap.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 23: The Fingo -->
+                <div class="project-card" data-category="finance" data-id="thefingo">
+                    <div class="project-img-wrapper">
+                        <img src="images/thefingo.png" alt="The Fingo Screenshot">
+                    </div>
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Vite React</span>
+                            <span class="project-tag">Budget Planner</span>
+                            <span class="project-tag">Fintech</span>
+                        </div>
+                        <h4 class="project-title">The Fingo Budgeting</h4>
+                        <div class="project-details-wrap">
+                            <p class="project-desc">Web dashboard displaying savings charts, balance sheet projections, and budget goals.</p>
+                            <div class="project-action-link">Inspect Specs <i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Career Roadmap) -->
+        <section class="experience-section" id="experience">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Timeline</h2>
+                <div class="section-subtitle">Chronology of my professional career, work scopes, and code releases.</div>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Timeline item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Jun 2024 - Present</div>
+                    <div class="timeline-content">
+                        <h4 class="timeline-role">Senior Freelance Developer</h4>
+                        <h5 class="timeline-company">Version 2.0.24</h5>
+                        <p class="timeline-details">
+                            - Located in <strong>Dera Ismail Khan</strong>, executing global design projects.<br>
+                            - Built premium state machines using BLoC and Riverpod.<br>
+                            - Debugged system sleep timers and optimized thread render times for Flutter interfaces.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Jan 2023 - May 2024</div>
+                    <div class="timeline-content">
+                        <h4 class="timeline-role">Senior Mobile Architect</h4>
+                        <h5 class="timeline-company">AppFactory Co.</h5>
+                        <p class="timeline-details">
+                            - Engineered cross-platform mobile architectures using Flutter.<br>
+                            - Supervised deployment schedules for Apple App Store and Google Play platforms.<br>
+                            - Managed secure transaction API integrations and complex custom animations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Mar 2021 - Dec 2022</div>
+                    <div class="timeline-content">
+                        <h4 class="timeline-role">Flutter Engineer</h4>
+                        <h5 class="timeline-company">ByteTech Labs</h5>
+                        <p class="timeline-details">
+                            - Developed 8+ consumer-facing mobile solutions.<br>
+                            - Integrated Firebase Realtime DB, Cloud Firestore, and REST endpoints.<br>
+                            - Configured Github action schedules for automated mobile testing routines.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Oct 2019 - Feb 2021</div>
+                    <div class="timeline-content">
+                        <h4 class="timeline-role">Junior App Developer</h4>
+                        <h5 class="timeline-company">Alpha Systems</h5>
+                        <p class="timeline-details">
+                            - Drafted cross-platform wireframes and prototypes.<br>
+                            - Collaborated with UI/UX layout design divisions to perfect user interfaces.<br>
+                            - Integrated push messages and local databases like SQLite.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="reviews-section" id="reviews">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Testimonials</h2>
+                <div class="section-subtitle">Verified feedback records provided by global product clients.</div>
+            </div>
+
+            <div class="reviews-carousel-container" id="reviews-carousel">
+                <div class="reviews-track" id="reviews-track">
+                    <!-- Review 1 -->
+                    <div class="review-glass-card">
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-quote">
+                            "Siddiqui creates the smoothest animations I've ever seen. The code quality is top-notch and scalable. Highly recommended for any complex project!"
+                        </p>
+                        <div class="review-user">
+                            <div class="review-avatar">HC</div>
+                            <div class="review-user-info">
+                                <h5>HappyClient_99</h5>
+                                <span>Product Client</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-glass-card">
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-quote">
+                            "Delivered the project well before the deadline. Communication was excellent throughout the process and development issues were resolved immediately."
+                        </p>
+                        <div class="review-user">
+                            <div class="review-avatar">PD</div>
+                            <div class="review-user-info">
+                                <h5>ProjectManager_Dave</h5>
+                                <span>Senior PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-glass-card">
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-quote">
+                            "The UI implementation matched the Figma designs 100%. Amazing attention to detail on component parameters and responsiveness."
+                        </p>
+                        <div class="review-user">
+                            <div class="review-avatar">DS</div>
+                            <div class="review-user-info">
+                                <h5>Designer_Sarah</h5>
+                                <span>Lead UI/UX Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-indicators" id="carousel-indicators">
+                <span class="indicator-dot active" data-slide="0"></span>
+                <span class="indicator-dot" data-slide="1"></span>
+                <span class="indicator-dot" data-slide="2"></span>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Inquiry</h2>
+                <div class="section-subtitle">Submit details here to establish communication.</div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="contact-text-wrap">
+                            <div class="contact-label">Email</div>
+                            <div class="contact-value">siddiqui.qureshi@example.com</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="contact-text-wrap">
+                            <div class="contact-label">Location</div>
+                            <div class="contact-value">Dera Ismail Khan, PK</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div class="contact-text-wrap">
+                            <div class="contact-label">Response Time</div>
+                            <div class="contact-value">Within 24 Hours</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form" id="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <input type="text" id="form-name" class="form-input" placeholder=" " required autocomplete="off">
+                            <label for="form-name" class="form-label">Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" class="form-input" placeholder=" " required autocomplete="off">
+                            <label for="form-email" class="form-label">Email Address</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="form-subject" class="form-input" placeholder=" " required autocomplete="off">
+                        <label for="form-subject" class="form-label">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="form-message" class="form-input" placeholder=" " required autocomplete="off"></textarea>
+                        <label for="form-message" class="form-label">Message Details</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="portfolio-wrapper">
+            <div class="footer-content">
+                <div class="footer-copy">
+                    &copy; 2026 Siddiqui Qureshi. All rights reserved.
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" class="social-link" title="Github">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:siddiqui.qureshi@example.com" class="social-link" title="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Project Modal -->
+    <div class="project-modal" id="project-modal">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="modal-close-btn" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-gallery">
+                <img src="" id="modal-image" alt="Project Display">
+            </div>
+            <div class="modal-content">
+                <div class="modal-header-info">
+                    <h3 class="modal-title" id="modal-title">Project Title</h3>
+                    <div class="modal-tags" id="modal-tags">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-desc-col">
+                        <h4>System Details</h4>
+                        <p id="modal-description">Detailed description goes here...</p>
+                        <p id="modal-extra-description">Extra challenge and solution details will render dynamically here...</p>
+                    </div>
+                    <div class="modal-meta-col">
+                        <h4>Parameters</h4>
+                        <ul class="modal-meta-list">
+                            <li class="modal-meta-item">
+                                <span class="modal-meta-label">Framework</span>
+                                <span class="modal-meta-value" id="meta-framework">Flutter</span>
+                            </li>
+                            <li class="modal-meta-item">
+                                <span class="modal-meta-label">Main Language</span>
+                                <span class="modal-meta-value" id="meta-language">Dart</span>
+                            </li>
+                            <li class="modal-meta-item">
+                                <span class="modal-meta-label">State Pattern</span>
+                                <span class="modal-meta-value" id="meta-state">GetX</span>
+                            </li>
+                            <li class="modal-meta-item">
+                                <span class="modal-meta-label">Security</span>
+                                <span class="modal-meta-value" id="meta-security">SHA-256 / HTTPS</span>
+                            </li>
+                        </ul>
+                        <div class="modal-links" id="modal-links">
+                            <!-- Filled dynamically by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
